@@ -13,3 +13,10 @@ This document defines an extension to the QUIC transport protocol to allow endpo
 Discussion of this work is encouraged to happen on the QUIC IETF mailing list [quic@ietf.org](mailto:quic@ietf.org) or on the [GitHub repository](https://github.com/igorlord/draft-ferrieuxhamchaoui-lossbits) which contains the draft.
 
 [draft-ferrieuxhamchaoui-quic-lossbits-03](https://tools.ietf.org/html/draft-ferrieuxhamchaoui-quic-lossbits-03)
+
+
+## Sender Control of Acknowledgement Delays in QUIC
+
+A receiver acknowledges received packets, but it can delay sending these acknowledgements. The delaying of acknowledgements can impact connection throughput, loss detection and congestion controller performance at a data sender, and CPU utilization at both a data sender and a data receiver. Reducing the frequency of acknowledgement packets can improve connection and endpoint performance in a number of ways. This document describes a QUIC extension for an endpoint to control its peer's delaying of acknowledgements.
+
+[draft-iyengar-quic-delayed-ack](https://datatracker.ietf.org/doc/draft-iyengar-quic-delayed-ack/)
