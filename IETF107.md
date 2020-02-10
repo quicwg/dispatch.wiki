@@ -20,4 +20,5 @@ Discussion of this work is encouraged to happen on the QUIC IETF mailing list [q
 A receiver acknowledges received packets, but it can delay sending these acknowledgements. The delaying of acknowledgements can impact connection throughput, loss detection and congestion controller performance at a data sender, and CPU utilization at both a data sender and a data receiver. Reducing the frequency of acknowledgement packets can improve connection and endpoint performance in a number of ways. This document describes a QUIC extension for an endpoint to control its peer's delaying of acknowledgements.
 
 Draft: [draft-iyengar-quic-delayed-ack](https://datatracker.ietf.org/doc/draft-iyengar-quic-delayed-ack/)
+
 Discussion: [GitHub repo](https://janaiyengar.github.io/ack-frequency) or [quic@ietf.org](mailto:quic@ietf.org)
