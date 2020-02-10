@@ -21,4 +21,4 @@ A receiver acknowledges received packets, but it can delay sending these acknowl
 
 Draft: [draft-iyengar-quic-delayed-ack](https://datatracker.ietf.org/doc/draft-iyengar-quic-delayed-ack/)
 
-Discussion: [GitHub repo](https://janaiyengar.github.io/ack-frequency) or [quic@ietf.org](mailto:quic@ietf.org)
+Discussion: [GitHub repo](https://github.com/janaiyengar/ack-frequency) or [quic@ietf.org](mailto:quic@ietf.org)
